@@ -39,7 +39,7 @@ jobs:
           kustomization: |
             config/default/kustomization.yaml
 
-      - uses: int128/diff-action@7d157ee0e4e33a930be4a424f41e805390f0ff19 # v2.43.0
+      - uses: int128/diff-action@aa894cae567a18b54a7c920fb17773db2c58f355 # v2.44.0
         id: diff
         with:
           base: ${{ steps.kustomize-base.outputs.directory }}
